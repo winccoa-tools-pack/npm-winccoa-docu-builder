@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.4] - 2026-12-02
+
+### Fixed
+
+- resolve katex and js-yaml security alerts in dev dependencies (#62)
+
+### Changed
+
+- deps-dev(deps-dev): bump @types/node (#68)
+- bump @winccoa-tools-pack/npm-winccoa-register-project (#67)
+- bump @winccoa-tools-pack/npm-winccoa-core (#66)
+- deps-dev(deps-dev): bump typescript-eslint from 8.73.0 to 8.74.0 (#65)
+- replace the old Pre-Release (Develop) workflow with the Pre-Release (Alpha) variant (#57)
+- deps-dev(deps-dev): bump markdownlint-cli from 0.50.0 to 0.50.1 (#61)
+
 ## [0.2.3] - 2026-11-26
 
 ### Fixed
